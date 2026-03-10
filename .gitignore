@@ -1,0 +1,12 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Local env
+.env
+
+# Generated outputs
+output/latest_brief.md
+output/latest_brief.json
+output/missing_authors.md
+data/seen_items.json

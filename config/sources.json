@@ -1,0 +1,317 @@
+﻿{
+  "max_items": 16,
+  "min_score": 4,
+  "recent_days": 7,
+  "allow_html_without_dates": false,
+  "openai_model": "gpt-5-mini",
+  "output_dir": "output",
+  "state_path": "data/seen_items.json",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://blog.google/technology/google-deepmind/",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/technology/google-deepmind/", "/google-deepmind/"],
+      "enabled": true
+    },
+    {
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/news/"],
+      "enabled": true
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/index/", "/news/"],
+      "enabled": false
+    },
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "category": "ai",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "category": "ai",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "category": "ai",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Financial Times Global Economy",
+      "url": "https://www.ft.com/global-economy?format=rss",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Bloomberg Markets",
+      "url": "https://feeds.bloomberg.com/markets/news.rss",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Federal Reserve Monetary Policy",
+      "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "MarketWatch Top Stories",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "The Economist Science & Technology",
+      "url": "https://www.economist.com/science-and-technology",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/science-and-technology/"],
+      "enabled": false
+    },
+    {
+      "name": "The Economist Finance & Economics / Zanny Beddoes Watch",
+      "url": "https://www.economist.com/finance-and-economics",
+      "category": "finance",
+      "mode": "html",
+      "include_patterns": ["/finance-and-economics/"],
+      "enabled": false
+    },
+    {
+      "name": "New York Times Technology",
+      "url": "https://www.nytimes.com/section/technology",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/202", "/technology/"],
+      "enabled": true
+    },
+    {
+      "name": "New York Times Business",
+      "url": "https://www.nytimes.com/section/business",
+      "category": "finance",
+      "mode": "html",
+      "include_patterns": ["/202", "/business/"],
+      "enabled": true
+    },
+    {
+      "name": "The Information",
+      "url": "https://www.theinformation.com/",
+      "category": "ai",
+      "mode": "html",
+      "enabled": false
+    },
+    {
+      "name": "The New Yorker",
+      "url": "https://www.newyorker.com/business",
+      "category": "finance",
+      "mode": "html",
+      "include_patterns": ["/magazine/", "/news/", "/business/", "/culture/"],
+      "enabled": true
+    },
+    {
+      "name": "The Atlantic Technology",
+      "url": "https://www.theatlantic.com/technology/",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/technology/archive/", "/ideas/archive/"],
+      "enabled": true
+    },
+    {
+      "name": "The Atlantic Economy & Business",
+      "url": "https://www.theatlantic.com/business/",
+      "category": "finance",
+      "mode": "html",
+      "include_patterns": ["/business/archive/", "/ideas/archive/"],
+      "enabled": true
+    },
+    {
+      "name": "Carnegie Endowment Technology",
+      "url": "https://carnegieendowment.org/topics/technology",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/article/", "/commentary/", "/posts/", "/research/"],
+      "enabled": true
+    },
+    {
+      "name": "SCMP Tech",
+      "url": "https://www.scmp.com/tech",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/tech/", "/business/", "/economy/"],
+      "enabled": true
+    },
+    {
+      "name": "Lex Fridman Podcast",
+      "url": "https://lexfridman.com/feed/podcast/",
+      "category": "ai",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "Hard Fork",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/column/hard-fork", "/202", "/podcasts/"],
+      "enabled": true
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/podcast",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/p/", "/podcast"],
+      "enabled": true
+    },
+    {
+      "name": "Dwarkesh Podcast",
+      "url": "https://api.substack.com/feed/podcast/69345.rss",
+      "category": "ai",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "The Gradient",
+      "url": "https://thegradient.pub/",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/", "podcast"],
+      "enabled": true
+    },
+    {
+      "name": "All-In Podcast",
+      "url": "https://allinchamathjason.libsyn.com/rss",
+      "category": "finance",
+      "mode": "rss",
+      "enabled": true
+    },
+    {
+      "name": "No Priors",
+      "url": "https://www.conviction.com/",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/", "no-priors"],
+      "enabled": true
+    },
+    {
+      "name": "Gradient Dissent",
+      "url": "https://wandb.ai/fully-connected/podcast",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/podcast", "/reports/"],
+      "enabled": true
+    },
+    {
+      "name": "Platformer / Casey Newton",
+      "url": "https://www.platformer.news/",
+      "category": "ai",
+      "mode": "html",
+      "enabled": true
+    },
+    {
+      "name": "Stratechery / Ben Thompson",
+      "url": "https://stratechery.com/",
+      "category": "ai",
+      "mode": "html",
+      "enabled": true
+    },
+    {
+      "name": "Kara Swisher",
+      "url": "https://nymag.com/author/kara-swisher/",
+      "category": "ai",
+      "mode": "html",
+      "enabled": true
+    },
+    {
+      "name": "Brad Stone / Bloomberg",
+      "url": "https://www.bloomberg.com/authors/ARbTQlRLRjE/brad-stone",
+      "category": "ai",
+      "mode": "html",
+      "include_patterns": ["/news/articles/"],
+      "enabled": false
+    },
+    {
+      "name": "Jill Lepore / The New Yorker",
+      "url": "https://www.newyorker.com/contributors/jill-lepore",
+      "category": "finance",
+      "mode": "html",
+      "enabled": true
+    },
+    {
+      "name": "John Lanchester / The New Yorker",
+      "url": "https://www.newyorker.com/contributors/john-lanchester",
+      "category": "finance",
+      "mode": "html",
+      "enabled": true
+    }
+  ],
+  "positive_keywords": [
+    { "keyword": "ai", "weight": 2 },
+    { "keyword": "artificial intelligence", "weight": 3 },
+    { "keyword": "agent", "weight": 2 },
+    { "keyword": "anthropic", "weight": 3 },
+    { "keyword": "deepmind", "weight": 3 },
+    { "keyword": "gemini", "weight": 2 },
+    { "keyword": "claude", "weight": 2 },
+    { "keyword": "nvidia", "weight": 3 },
+    { "keyword": "tech", "weight": 1 },
+    { "keyword": "chip", "weight": 2 },
+    { "keyword": "semiconductor", "weight": 2 },
+    { "keyword": "fed", "weight": 2 },
+    { "keyword": "federal reserve", "weight": 3 },
+    { "keyword": "inflation", "weight": 2 },
+    { "keyword": "earnings", "weight": 2 },
+    { "keyword": "rate", "weight": 2 },
+    { "keyword": "treasury", "weight": 2 },
+    { "keyword": "stocks", "weight": 1 },
+    { "keyword": "market", "weight": 1 },
+    { "keyword": "bitcoin", "weight": 2 },
+    { "keyword": "china", "weight": 1 },
+    { "keyword": "podcast", "weight": 1 },
+    { "keyword": "interview", "weight": 1 }
+  ],
+  "negative_keywords": [
+    { "keyword": "sports", "weight": 3 },
+    { "keyword": "celebrity", "weight": 3 },
+    { "keyword": "lifestyle", "weight": 2 },
+    { "keyword": "travel", "weight": 2 }
+  ],
+  "tracked_authors": [
+    { "name": "zanny beddoes", "weight": 3, "search_hint": "Zanny Beddoes site:economist.com", "homepage_url": "https://www.economist.com/byline/zanny-minton-beddoes" },
+    { "name": "martin wolf", "weight": 4, "search_hint": "Martin Wolf site:ft.com", "homepage_url": "https://www.ft.com/martin-wolf" },
+    { "name": "gillian tett", "weight": 4, "search_hint": "Gillian Tett site:ft.com", "homepage_url": "https://www.ft.com/gillian-tett" },
+    { "name": "rana foroohar", "weight": 4, "search_hint": "Rana Foroohar site:ft.com", "homepage_url": "https://www.ft.com/rana-foroohar" },
+    { "name": "kara swisher", "weight": 4, "search_hint": "Kara Swisher site:nymag.com OR site:voxmedia.com", "homepage_url": "https://nymag.com/author/kara-swisher/" },
+    { "name": "ben thompson", "weight": 4, "search_hint": "Ben Thompson site:stratechery.com", "homepage_url": "https://stratechery.com/" },
+    { "name": "casey newton", "weight": 4, "search_hint": "Casey Newton site:platformer.news", "homepage_url": "https://www.platformer.news/" },
+    { "name": "brad stone", "weight": 4, "search_hint": "Brad Stone site:bloomberg.com", "homepage_url": "https://www.bloomberg.com/authors/ARbTQlRLRjE/brad-stone" },
+    { "name": "john lanchester", "weight": 3, "search_hint": "John Lanchester site:newyorker.com", "homepage_url": "https://www.newyorker.com/contributors/john-lanchester" },
+    { "name": "jill lepore", "weight": 3, "search_hint": "Jill Lepore site:newyorker.com OR site:newyorker.com/contributors/jill-lepore", "homepage_url": "https://www.newyorker.com/contributors/jill-lepore" }
+  ]
+}

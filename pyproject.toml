@@ -1,0 +1,19 @@
+﻿[project]
+name = "news-pusher"
+version = "0.1.0"
+description = "Automated AI and finance news collector and pusher"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Codex" }
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
